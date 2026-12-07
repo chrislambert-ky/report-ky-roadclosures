@@ -1,5 +1,37 @@
 [
   {
+    "latitude": "36.663677",
+    "longitude": "-89.080684",
+    "Comments": "Roadway blocked due to flooding. Updates as available.",
+    "Reported_On": "2023-01-04 13:24:08",
+    "End_Date": "2026-12-06 23:58:06",
+    "Duration_Hours": "34378.5661",
+    "District_Number": 1,
+    "County_Name": "Hickman",
+    "Milepoint": 14,
+    "Road_Name": "KY-123 W",
+    "Route": "KY-123",
+    "Route_Label": "KY-123",
+    "Route_Prefix": "KY",
+    "Snap_Status": true
+  },
+  {
+    "latitude": "36.899905",
+    "longitude": "-88.95131",
+    "Comments": "Roadway blocked due to flooding. Updates as available",
+    "Reported_On": "2026-12-06 12:11:10",
+    "End_Date": "2026-12-06 20:40:11",
+    "Duration_Hours": "8.4836",
+    "District_Number": 1,
+    "County_Name": "Carlisle",
+    "Milepoint": 4,
+    "Road_Name": "US-62",
+    "Route": "US-62",
+    "Route_Label": "US-62",
+    "Route_Prefix": "US",
+    "Snap_Status": true
+  },
+  {
     "latitude": "39.072063",
     "longitude": "-84.524006",
     "Comments": "",
@@ -112,8 +144,8 @@
     "Snap_Status": true
   },
   {
-    "latitude": "37.70739",
-    "longitude": "-87.734606",
+    "latitude": "37.707397",
+    "longitude": "-87.734611",
     "Comments": "Roadway blocked due to flooding. Updates as available.",
     "Reported_On": "2025-02-15 23:33:29",
     "End_Date": "2026-07-29 11:14:01",
@@ -128,15 +160,15 @@
     "Snap_Status": true
   },
   {
-    "latitude": "37.790954",
-    "longitude": "-87.519369",
+    "latitude": "37.790962",
+    "longitude": "-87.519374",
     "Comments": "Roadway blocked due to flooding. Updates as available.",
     "Reported_On": "2025-02-15 23:30:09",
     "End_Date": "2026-07-29 11:10:02",
     "Duration_Hours": "12683.6647",
     "District_Number": 2,
     "County_Name": "Henderson",
-    "Milepoint": 4,
+    "Milepoint": 4.001,
     "Road_Name": "AIRLINE RD",
     "Route": "KY-812",
     "Route_Label": "KY-812",
@@ -192,8 +224,8 @@
     "Snap_Status": true
   },
   {
-    "latitude": "37.182167",
-    "longitude": "-88.099146",
+    "latitude": "37.182174",
+    "longitude": "-88.099151",
     "Comments": "Roadway blocked due to flooding. Updates as available.",
     "Reported_On": "2023-02-16 08:53:36",
     "End_Date": "2026-07-27 13:10:05",
@@ -364,22 +396,6 @@
     "Road_Name": "E CARROLL ST",
     "Route": "KY-94",
     "Route_Label": "KY-94",
-    "Route_Prefix": "KY",
-    "Snap_Status": true
-  },
-  {
-    "latitude": "36.663684",
-    "longitude": "-89.08069",
-    "Comments": "Roadway blocked due to flooding. Updates as available.",
-    "Reported_On": "2023-01-04 13:24:08",
-    "End_Date": "2026-07-17 08:50:02",
-    "Duration_Hours": "30955.4317",
-    "District_Number": 1,
-    "County_Name": "Hickman",
-    "Milepoint": 14,
-    "Road_Name": "KY-123 W",
-    "Route": "KY-123",
-    "Route_Label": "KY-123",
     "Route_Prefix": "KY",
     "Snap_Status": true
   },
@@ -816,8 +832,8 @@
     "Snap_Status": true
   },
   {
-    "latitude": "37.011152",
-    "longitude": "-88.632743",
+    "latitude": "37.011159",
+    "longitude": "-88.632748",
     "Comments": "Roadway blocked due to flooding. Updates as available.",
     "Reported_On": "2023-07-19 11:01:04",
     "End_Date": "2026-07-10 12:42:02",
@@ -912,8 +928,8 @@
     "Snap_Status": true
   },
   {
-    "latitude": "36.554128",
-    "longitude": "-89.009219",
+    "latitude": "36.554135",
+    "longitude": "-89.009225",
     "Comments": "Roadway blocked due to flooding. Updates as available.",
     "Reported_On": "2025-04-04 07:32:10",
     "End_Date": "2026-07-10 08:24:03",
@@ -1008,8 +1024,8 @@
     "Snap_Status": true
   },
   {
-    "latitude": "37.552935",
-    "longitude": "-86.701494",
+    "latitude": "37.552943",
+    "longitude": "-86.701499",
     "Comments": "Roadway blocked due to flooding. Updates as available.",
     "Reported_On": "2023-01-03 09:08:32",
     "End_Date": "2026-07-06 11:04:02",
@@ -1120,8 +1136,8 @@
     "Snap_Status": true
   },
   {
-    "latitude": "37.676873",
-    "longitude": "-87.101143",
+    "latitude": "37.67688",
+    "longitude": "-87.101148",
     "Comments": "Road blocked due to flooding.  Updates as available.",
     "Reported_On": "2023-02-17 11:12:17",
     "End_Date": "2026-07-04 08:06:02",
@@ -1392,8 +1408,8 @@
     "Snap_Status": true
   },
   {
-    "latitude": "37.629091",
-    "longitude": "-86.942315",
+    "latitude": "37.629098",
+    "longitude": "-86.94232",
     "Comments": "Roadway blocked due to flooding.  Updates as available.",
     "Reported_On": "2025-04-05 17:56:08",
     "End_Date": "2026-06-30 09:52:03",
@@ -3504,6 +3520,22 @@
     "Snap_Status": true
   },
   {
+    "latitude": "37.950349",
+    "longitude": "-86.354103",
+    "Comments": "Roadway blocked due to flooding. Updates as available.",
+    "Reported_On": "2025-04-04 20:54:50",
+    "End_Date": "2025-10-09 10:38:02",
+    "Duration_Hours": "4501.72",
+    "District_Number": 4,
+    "County_Name": "Meade",
+    "Milepoint": 0.099,
+    "Road_Name": "HARDESTY RAYMOND RD",
+    "Route": "KY-823",
+    "Route_Label": "KY-823",
+    "Route_Prefix": "KY",
+    "Snap_Status": true
+  },
+  {
     "latitude": "37.774866",
     "longitude": "-87.491149",
     "Comments": "Roadway blocked due to flooding. Updates as available.",
@@ -4960,6 +4992,22 @@
     "Snap_Status": true
   },
   {
+    "latitude": "36.663684",
+    "longitude": "-89.08069",
+    "Comments": "Roadway blocked due to flooding. Updates as available.",
+    "Reported_On": "2023-01-04 13:24:08",
+    "End_Date": "2025-05-18 08:34:02",
+    "Duration_Hours": "20755.165",
+    "District_Number": 1,
+    "County_Name": "Hickman",
+    "Milepoint": 14,
+    "Road_Name": "KY-123 W",
+    "Route": "KY-123",
+    "Route_Label": "KY-123",
+    "Route_Prefix": "KY",
+    "Snap_Status": true
+  },
+  {
     "latitude": "37.139836",
     "longitude": "-88.114472",
     "Comments": "Roadway blocked due to flooding. Updates as available.",
@@ -5872,6 +5920,22 @@
     "Snap_Status": true
   },
   {
+    "latitude": "37.353744",
+    "longitude": "-87.069691",
+    "Comments": "Roadway blocked due to flooding. Updates as available.",
+    "Reported_On": "2025-03-16 10:01:41",
+    "End_Date": "2025-04-25 09:08:01",
+    "Duration_Hours": "959.1056",
+    "District_Number": 2,
+    "County_Name": "Muhlenberg",
+    "Milepoint": 2.201,
+    "Road_Name": "KY-2590",
+    "Route": "KY-2590",
+    "Route_Label": "KY-2590",
+    "Route_Prefix": "KY",
+    "Snap_Status": true
+  },
+  {
     "latitude": "37.527686",
     "longitude": "-87.355909",
     "Comments": "Roadway blocked due to flooding. Updates as available.",
@@ -6749,6 +6813,22 @@
     "Route": "KY-891",
     "Route_Label": "KY-891",
     "Route_Prefix": "KY",
+    "Snap_Status": true
+  },
+  {
+    "latitude": "37.483635",
+    "longitude": "-87.294306",
+    "Comments": "Roadway blocked due to flooding. Updates as available.",
+    "Reported_On": "2025-04-06 00:07:21",
+    "End_Date": "2025-04-21 06:54:02",
+    "Duration_Hours": "366.7781",
+    "District_Number": 2,
+    "County_Name": "McLean",
+    "Milepoint": 0,
+    "Road_Name": "POND DRAIN LOOP",
+    "Route": "CR-1235",
+    "Route_Label": "CR-1235",
+    "Route_Prefix": "CR",
     "Snap_Status": true
   },
   {
@@ -11760,22 +11840,6 @@
     "Snap_Status": true
   },
   {
-    "latitude": "37.707397",
-    "longitude": "-87.734611",
-    "Comments": "Roadway blocked due to flooding. Updates as available.",
-    "Reported_On": "2025-02-15 23:33:29",
-    "End_Date": "2025-04-10 18:46:02",
-    "Duration_Hours": "1291.2092",
-    "District_Number": 2,
-    "County_Name": "Henderson",
-    "Milepoint": 2,
-    "Road_Name": "HOUSEBRIDGE RD",
-    "Route": "KY-1557",
-    "Route_Label": "KY-1557",
-    "Route_Prefix": "KY",
-    "Snap_Status": true
-  },
-  {
     "latitude": "36.860597",
     "longitude": "-87.513575",
     "Comments": "Roadway blocked due to flooding. Updates as available.",
@@ -15821,22 +15885,6 @@
     "Route": "US-62",
     "Route_Label": "US-62",
     "Route_Prefix": "US",
-    "Snap_Status": true
-  },
-  {
-    "latitude": "37.629098",
-    "longitude": "-86.94232",
-    "Comments": "Roadway blocked due to flooding.  Updates as available.",
-    "Reported_On": "2025-04-05 17:56:08",
-    "End_Date": "2025-04-08 10:16:02",
-    "Duration_Hours": "64.3317",
-    "District_Number": 2,
-    "County_Name": "Daviess",
-    "Milepoint": 0.1,
-    "Road_Name": "KY-762",
-    "Route": "KY-762",
-    "Route_Label": "KY-762",
-    "Route_Prefix": "KY",
     "Snap_Status": true
   },
   {
@@ -25868,22 +25916,6 @@
     "Road_Name": "RICHWOOD RD",
     "Route": "KY-338",
     "Route_Label": "KY-338",
-    "Route_Prefix": "KY",
-    "Snap_Status": true
-  },
-  {
-    "latitude": "36.554135",
-    "longitude": "-89.009225",
-    "Comments": "Roadway blocked due to flooding. Updates as available.",
-    "Reported_On": "2025-04-04 07:32:10",
-    "End_Date": "2025-04-04 09:22:01",
-    "Duration_Hours": "1.8308",
-    "District_Number": 1,
-    "County_Name": "Fulton",
-    "Milepoint": 23.4,
-    "Road_Name": "KY-94 E",
-    "Route": "KY-94",
-    "Route_Label": "KY-94",
     "Route_Prefix": "KY",
     "Snap_Status": true
   },
@@ -37472,22 +37504,6 @@
     "Snap_Status": true
   },
   {
-    "latitude": "37.790962",
-    "longitude": "-87.519374",
-    "Comments": "Roadway blocked due to flooding. Updates as available.",
-    "Reported_On": "2025-02-15 23:30:09",
-    "End_Date": "2025-02-17 11:52:02",
-    "Duration_Hours": "36.3647",
-    "District_Number": 2,
-    "County_Name": "Henderson",
-    "Milepoint": 4.001,
-    "Road_Name": "AIRLINE RD",
-    "Route": "KY-812",
-    "Route_Label": "KY-812",
-    "Route_Prefix": "KY",
-    "Snap_Status": true
-  },
-  {
     "latitude": "37.633879",
     "longitude": "-87.177042",
     "Comments": "Roadway blocked due to flooding. Updates as available.",
@@ -47456,22 +47472,6 @@
     "Snap_Status": true
   },
   {
-    "latitude": "37.552943",
-    "longitude": "-86.701499",
-    "Comments": "Roadway blocked due to flooding. Updates as available.",
-    "Reported_On": "2023-01-03 09:08:32",
-    "End_Date": "2024-05-11 18:14:00",
-    "Duration_Hours": "11865.0911",
-    "District_Number": 2,
-    "County_Name": "Ohio",
-    "Milepoint": 3,
-    "Road_Name": "KY-919",
-    "Route": "KY-919",
-    "Route_Label": "KY-919",
-    "Route_Prefix": "KY",
-    "Snap_Status": true
-  },
-  {
     "latitude": "36.921134",
     "longitude": "-88.862488",
     "Comments": "Roadway blocked due to flooding. Updates as available.",
@@ -50636,22 +50636,6 @@
     "Road_Name": "EDGEHILL TRL",
     "Route": "KY-1270",
     "Route_Label": "KY-1270",
-    "Route_Prefix": "KY",
-    "Snap_Status": true
-  },
-  {
-    "latitude": "37.011159",
-    "longitude": "-88.632748",
-    "Comments": "Roadway blocked due to flooding. Updates as available.",
-    "Reported_On": "2023-07-19 11:01:04",
-    "End_Date": "2023-07-20 10:06:00",
-    "Duration_Hours": "23.0822",
-    "District_Number": 1,
-    "County_Name": "McCracken",
-    "Milepoint": 3.2,
-    "Road_Name": "KY-1014",
-    "Route": "KY-1014",
-    "Route_Label": "KY-1014",
     "Route_Prefix": "KY",
     "Snap_Status": true
   },
@@ -53980,22 +53964,6 @@
     "Road_Name": "KY-828",
     "Route": "KY-828",
     "Route_Label": "KY-828",
-    "Route_Prefix": "KY",
-    "Snap_Status": true
-  },
-  {
-    "latitude": "37.67688",
-    "longitude": "-87.101148",
-    "Comments": "Road blocked due to flooding.  Updates as available.",
-    "Reported_On": "2023-02-17 11:12:17",
-    "End_Date": "2023-02-21 09:48:00",
-    "Duration_Hours": "94.5953",
-    "District_Number": 2,
-    "County_Name": "Daviess",
-    "Milepoint": 2,
-    "Road_Name": "HILL BRIDGE RD",
-    "Route": "KY-298",
-    "Route_Label": "KY-298",
     "Route_Prefix": "KY",
     "Snap_Status": true
   },
@@ -57548,22 +57516,6 @@
     "Road_Name": "BONDS RD",
     "Route": "KY-1255",
     "Route_Label": "KY-1255",
-    "Route_Prefix": "KY",
-    "Snap_Status": true
-  },
-  {
-    "latitude": "37.182174",
-    "longitude": "-88.099151",
-    "Comments": "Roadway blocked due to flooding. Updates as available.",
-    "Reported_On": "2023-02-16 08:53:36",
-    "End_Date": "2023-02-17 08:24:00",
-    "Duration_Hours": "23.5067",
-    "District_Number": 1,
-    "County_Name": "Crittenden",
-    "Milepoint": 5,
-    "Road_Name": "KY-902",
-    "Route": "KY-902",
-    "Route_Label": "KY-902",
     "Route_Prefix": "KY",
     "Snap_Status": true
   },
@@ -63840,22 +63792,6 @@
     "Road_Name": "KY-261",
     "Route": "KY-261",
     "Route_Label": "KY-261",
-    "Route_Prefix": "KY",
-    "Snap_Status": true
-  },
-  {
-    "latitude": "37.11678",
-    "longitude": "-87.622314",
-    "Comments": "Roadway blocked due to flooding. Updates as available.",
-    "Reported_On": "2022-04-13 13:18:00",
-    "End_Date": "2022-04-17 17:58:01",
-    "Duration_Hours": "100.6669",
-    "District_Number": 2,
-    "County_Name": "Christian",
-    "Milepoint": 3.141,
-    "Road_Name": "COLLINS BRIDGE RD",
-    "Route": "KY-1338",
-    "Route_Label": "KY-1338",
     "Route_Prefix": "KY",
     "Snap_Status": true
   },
