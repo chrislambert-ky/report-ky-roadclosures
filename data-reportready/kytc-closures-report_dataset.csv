@@ -1,5 +1,5 @@
 District,County,Route,Road_Name,Begin_MP,End_MP,Comments,Reported_On,End_Date,latitude,longitude,Duration_Default,Duration_Hours
-1,Hickman,KY-123,KY-123 W,14.0,16.0,Roadway blocked due to flooding. Updates as available.,2023-01-04 13:24:08,2026-12-11 00:00:10,36.663677,-89.080684,1436 days 10:36:02,34474.6006
+1,Hickman,KY-123,KY-123 W,14.0,16.0,Roadway blocked due to flooding. Updates as available.,2023-01-04 13:24:08,2026-12-11 10:24:01,36.663684,-89.08069,1436 days 20:59:53,34484.9981
 12,Pike,US-460A,FERRELLS CREEK RD,22.9,22.9,,2026-12-07 02:56:02,2026-12-07 06:58:02,37.376787,-82.252896,0 days 04:02:00,4.0333
 1,Carlisle,US-62,US-62,4.0,4.0,Roadway blocked due to flooding. Updates as available,2026-12-06 12:11:10,2026-12-06 20:40:11,36.899905,-88.95131,0 days 08:29:01,8.4836
 6,Kenton,US-25,DIXIE HWY,12.0,12.0,,2026-11-26 11:42:17,2026-11-26 14:58:01,39.072063,-84.524006,0 days 03:15:44,3.2622
@@ -220,7 +220,6 @@ District,County,Route,Road_Name,Begin_MP,End_MP,Comments,Reported_On,End_Date,la
 2,Daviess,KY-405,KY-405,0.1,1.0,Roadway blocked due to flooding. Updates as available.,2025-10-07 12:12:49,2025-10-16 11:48:01,37.806952,-87.022568,8 days 23:35:12,215.5867
 2,Daviess,KY-764,KY-764,7.0,9.0,Roadway blocked due to flooding. Updates as available.,2025-10-07 11:23:12,2025-10-16 11:48:01,37.722616,-86.868361,9 days 00:24:49,216.4136
 4,Meade,KY-823,HARDESTY RAYMOND RD,0.1,1.0,Roadway blocked due to flooding. Updates as available.,2025-04-04 20:54:50,2025-10-09 10:38:02,37.948928,-86.347398,187 days 13:43:12,4501.72
-4,Meade,KY-823,HARDESTY RAYMOND RD,0.1,1.0,Roadway blocked due to flooding. Updates as available.,2025-04-04 20:54:50,2025-10-09 10:38:02,37.950349,-86.354103,187 days 13:43:12,4501.72
 2,Henderson,KY-812,AIRLINE RD,2.1,5.3,Roadway blocked due to flooding. Updates as available.,2025-10-07 10:37:35,2025-10-09 10:00:01,37.774866,-87.491149,1 days 23:22:26,47.3739
 2,Webster,KY-120,KY-120,12.5,12.9,Roadway blocked due to flooding. Updates as available.,2025-10-07 16:15:47,2025-10-08 18:12:01,37.454226,-87.648978,1 days 01:56:14,25.9372
 2,Webster,KY-270,KY-270,6.8,8.3,Roadway blocked due to flooding. Updates as available.,2023-02-16 10:20:17,2025-10-08 18:12:01,37.468124,-87.795915,965 days 07:51:44,23167.8622
@@ -312,7 +311,6 @@ District,County,Route,Road_Name,Begin_MP,End_MP,Comments,Reported_On,End_Date,la
 10,Estill,KY-1571,MAIN ST,0.1,5.5,Roadway blocked due to flooding.  Updates as available.,2025-05-17 17:58:13,2025-05-19 18:36:02,37.682048,-83.947573,2 days 00:37:49,48.6303
 10,Estill,KY-3328,RED LICK RD,0.1,1.0,Road blocked due to flooding.,2025-05-17 11:35:34,2025-05-19 18:36:02,37.662789,-84.00193,2 days 07:00:28,55.0078
 2,Union,KY-2101,KY-2101,0.1,1.7,Roadway blocked due to flooding. Updates as available.,2025-04-06 00:16:04,2025-05-19 17:24:01,37.617458,-88.007117,43 days 17:07:57,1049.1325
-1,Hickman,KY-123,KY-123 W,14.0,16.0,Roadway blocked due to flooding. Updates as available.,2023-01-04 13:24:08,2025-05-18 08:34:02,36.663684,-89.08069,864 days 19:09:54,20755.165
 1,Lyon,KY-1943,KY-1943,3.0,4.0,Roadway blocked due to flooding. Updates as available.,2024-11-10 12:51:55,2025-05-17 16:22:01,37.139836,-88.114472,188 days 03:30:06,4515.5017
 2,Christian,KY-695,COX MILL RD,3.8,4.4,Roadway blocked due to flooding.  Updates as available.,2025-04-09 18:27:51,2025-05-17 09:56:01,36.780883,-87.605708,37 days 15:28:10,903.4694
 3,Todd,KY-1802,HAMMACKSVILLE RD,0.3,0.3,Roadway blocked due to flooding.  Updates as available.,2025-04-14 16:27:09,2025-05-13 14:06:01,36.675712,-87.291282,28 days 21:38:52,693.6478
@@ -648,7 +646,6 @@ District,County,Route,Road_Name,Begin_MP,End_MP,Comments,Reported_On,End_Date,la
 12,Johnson,KY-689,KY-689,3.0,3.0,Roadway blocked due to flooding. Updates as available.,2025-04-04 19:10:07,2025-04-11 18:34:02,37.891664,-82.935509,6 days 23:23:55,167.3986
 2,McLean,KY-85,KY-85,6.6,8.3,Both directions all lanes blocked due to flooding. Seek alternate route.,2025-04-11 07:48:09,2025-04-11 17:42:02,37.447596,-87.201167,0 days 09:53:53,9.8981
 2,McLean,KY-2385,KY-2385,0.1,4.4,Roadway blocked due to flooding. Updates as available.,2025-02-21 09:29:20,2025-04-11 17:40:02,37.460371,-87.309867,49 days 08:10:42,1184.1783
-2,McLean,KY-2385,KY-2385,0.1,4.4,Roadway blocked due to flooding. Updates as available.,2025-02-21 09:29:20,2025-04-11 17:40:02,37.458311,-87.278655,49 days 08:10:42,1184.1783
 2,Hopkins,KY-862,LENIN RD,2.8,5.0,Roadway blocked due to flooding. Updates as available. .,2025-04-07 10:47:10,2025-04-11 17:30:01,37.389678,-87.433769,4 days 06:42:51,102.7142
 2,Hopkins,KY-2337,TUCKER SCHOOLHOUSE RD,4.0,4.0,Roadway blocked due to flooding. Updates as available.,2025-04-04 14:32:30,2025-04-11 17:28:02,37.379667,-87.501714,7 days 02:55:32,170.9256
 2,Hopkins,US-41A,NEBO RD,12.0,13.0,Roadway blocked due to flooding. Updates as available.,2025-02-15 23:36:54,2025-04-11 17:24:06,37.392872,-87.696483,54 days 17:47:12,1313.7867
@@ -928,6 +925,7 @@ District,County,Route,Road_Name,Begin_MP,End_MP,Comments,Reported_On,End_Date,la
 4,Larue,KY-583,YOUNGERS CRK RD,0.1,3.0,Roadway blocked due to flooding. Updates as available.,2025-04-07 06:35:13,2025-04-08 16:44:02,37.689778,-85.623718,1 days 10:08:49,34.1469
 4,Nelson,US-62,BLOOMFIELD RD,24.0,27.0,Roadway blocked due to flooding. Updates as available.,2025-04-04 21:01:23,2025-04-08 16:32:02,37.872118,-85.315548,3 days 19:30:39,91.5108
 4,Larue,KY-2217,PHILLIPS LN,0.1,1.0,Roadway blocked due to flooding. Updates as available.,2025-02-16 22:33:16,2025-04-08 16:20:02,37.581258,-85.731786,50 days 17:46:46,1217.7794
+4,Larue,KY-2217,PHILLIPS LN,0.1,1.0,Roadway blocked due to flooding. Updates as available.,2025-02-16 22:33:16,2025-04-08 16:20:02,37.581563,-85.73548,50 days 17:46:46,1217.7794
 4,Hardin,US-31WX,MAIN ST,0.1,2.0,ROAD CLOSED HIGH WATER,2025-04-08 14:18:57,2025-04-08 16:12:02,37.980246,-85.962241,0 days 01:53:05,1.8847
 4,Hardin,KY-222,W GLENDALE-HODGENVILLE RD,2.0,3.0,Roadway blocked due to flooding. Updates as available.,2025-04-04 20:38:19,2025-04-08 16:10:02,37.616922,-85.944055,3 days 19:31:43,91.5286
 4,Hardin,I-65,I-65,91.0,91.0,Northbound exit ramp to the Western Kentucky Parkway (exit 91B) blocked.,2025-04-05 11:38:36,2025-04-08 16:08:02,37.67243,-85.851296,3 days 04:29:26,76.4906
