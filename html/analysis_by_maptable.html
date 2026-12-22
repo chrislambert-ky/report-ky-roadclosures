@@ -15,11 +15,11 @@
     <title>Analysis of KY Road Closures: Map + Table</title>
     <link rel="stylesheet" href="../css/analysis_by_maptable.css">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css" />
-    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
     <link href="https://unpkg.com/tabulator-tables@6.3.1/dist/css/tabulator.min.css" rel="stylesheet">
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
     <script type="text/javascript" src="https://unpkg.com/tabulator-tables@6.3.1/dist/js/tabulator.min.js"></script>
 </head>
 <body>
@@ -257,17 +257,6 @@
       }
     }
 
-    function updateCurrentTableRows() {
-      if (!gridApi) {
-        currentTableRows = Array.isArray(fullData) ? fullData.slice() : [];
-        return;
-      }
-
-      currentTableRows = gridApi.getRows()
-        .filter(row => row.isVisible())
-        .map(row => row.getData());
-    }
-
     function applyDropdownFiltersAndUpdate() {
       populateDropdownOptions();
       const filteredRows = getDropdownFilteredData();
@@ -285,7 +274,6 @@
       if (gridApi) {
         gridApi.setData(filteredRows);
         gridApi.setPage(1);
-        updateCurrentTableRows();
       }
     }
 
@@ -440,21 +428,9 @@
       return currentTableRows;
     }
 
-    function syncMapFromTable() {
-      updateCurrentTableRows();
+    function syncMapFromTable(filters, rows) {
+      currentTableRows = rows.map(row => row.getData());
       renderMap(getMapRowsForCurrentSelection());
-    }
-
-    function attachHeaderFilterListeners() {
-      const tableEl = document.getElementById('myTable');
-      if (!tableEl || tableEl._mapFilterListenerAttached) return;
-      tableEl.addEventListener('input', function(e) {
-        const target = e.target;
-        if (!(target instanceof HTMLInputElement)) return;
-        if (!target.closest('.tabulator-header-filter')) return;
-        window.setTimeout(syncMapFromTable, 50);
-      });
-      tableEl._mapFilterListenerAttached = true;
     }
 
     function getMapRowsForCurrentSelection() {
@@ -462,13 +438,6 @@
         return currentTableRows;
       }
       return selectedMapRecords.filter(record => currentTableRows.some(row => row === record));
-    }
-
-    function handleGridFilterChange() {
-      updateCurrentTableRows();
-      if (!selectedMapRecord) {
-        renderMap(currentTableRows);
-      }
     }
 
     function clearTableSelection() {
@@ -571,18 +540,15 @@
         movableColumns: false,
         rowFormatter: function(row) {
           row.getElement().style.minHeight = '24px';
-        },
-        rowClick: function(e, row) {
-          toggleSelectedRow(row);
-        },
-        dataFiltered: function() {
-          syncMapFromTable();
         }
       });
 
-      attachHeaderFilterListeners();
+      gridApi.on('rowClick', function(e, row) {
+        if (e.target.closest('.map-select-checkbox')) return;
+        toggleSelectedRow(row);
+      });
+      gridApi.on('dataFiltered', syncMapFromTable);
       window.gridApi = gridApi;
-      updateCurrentTableRows();
       renderMap(initialRows);
     }
 
@@ -615,6 +581,7 @@
       dropdownFilters.route = '';
 
       clearTableSelection();
+      if (gridApi) gridApi.clearHeaderFilter();
 
       const yearSelect = document.getElementById('yearFilterSelect');
       const districtSelect = document.getElementById('districtFilterSelect');
@@ -694,7 +661,7 @@
       const clusterToggle = document.getElementById('enableClustering');
       if (clusterToggle) {
         clusterToggle.addEventListener('change', function() {
-          renderMap(getGridFilteredData());
+          renderMap(getMapRowsForCurrentSelection());
         });
       }
 
