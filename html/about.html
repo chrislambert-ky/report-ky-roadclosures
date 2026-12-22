@@ -14,20 +14,49 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About - KY Road Closures</title>
     <link rel="stylesheet" href="../css/about.css">
+    <link rel="stylesheet" href="../css/site.css">
 </head>
-<body>
-    <nav class="main-nav">
-        <a class="nav-link" href="../index.html">Home</a>
-        <a class="nav-link" href="analysis_dashboard.html">Analysis Dashboard</a>
-    <a class="nav-link" href="analysis_by_maptable.html">Map + Table View</a>
-    <a class="nav-link" href="analysis_by_table.html">Table View</a>
-
-        <a class="nav-link" href="about.html">About</a>
-    </nav>
-    <div>
-    <h1>About This Project</h1>
-    <h2>This project provides an interactive report for exploring Kentucky road closures. Its Analysis Dashboard combines closure counts and total duration with linked time and geography filters.</h2>
-    </div>
+<body class="about-page">
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="site-brand" href="../index.html"><span class="site-brand-mark" aria-hidden="true">KY</span><span class="site-brand-text">KYTC Closures<small>Roadway Analysis</small></span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="analysis_dashboard.html">Analysis Dashboard</a>
+          <a href="analysis_by_maptable.html">Map + Table</a>
+          <a href="analysis_by_table.html">Table View</a>
+          <a href="about.html" aria-current="page">About Project</a>
+        </nav>
+        <div class="site-external"><a href="https://goky.ky.gov" target="_blank" rel="noopener noreferrer">GoKY</a><a href="https://trak.kytc.ky.gov/" target="_blank" rel="noopener noreferrer">TRAK</a></div>
+      </div>
+    </header>
+    <main class="about-content">
+      <header class="about-intro">
+        <h1>About This Project</h1>
+        <p>An open-source historical analysis of Kentucky Transportation Cabinet (KYTC) road closure data, combining Python ETL pipelines with a static GitHub Pages interface.</p>
+      </header>
+      <div class="about-cards">
+        <article class="civic-card about-card">
+          <h2>Data Disclaimer</h2>
+          <p>This dataset is not a comprehensive list of all road closures or damaged roadways. Records include reports verified by the Transportation Operations Center in real time and displayed on GoKY.</p>
+          <div class="about-actions"><a class="civic-button primary" href="https://goky.ky.gov" target="_blank" rel="noopener noreferrer">GoKY real-time info</a><a class="civic-button" href="https://www.waze.com/en/live-map/" target="_blank" rel="noopener noreferrer">Waze live map</a></div>
+        </article>
+        <article class="civic-card about-card">
+          <h2>Personal Note</h2>
+          <p>Created by Chris Lambert, IT Project Manager and Data Analyst. While I am an employee of KYTC, this is an independent learning project, not an official KYTC analysis.</p>
+          <p>Built for the Code:You capstone, bringing SQL, business intelligence, and Python ETL experience into web development.</p>
+        </article>
+      </div>
+      <section class="civic-card about-architecture">
+        <span class="civic-kicker">Architecture</span>
+        <h2>Nightly ETL &amp; Static Hosting</h2>
+        <div class="architecture-steps">
+          <article><h3>1. Python ETL</h3><p>Reads annual KYTC CSVs, normalizes Eastern timestamps, calculates durations, and deduplicates snapshots.</p></article>
+          <article><h3>2. Node.js Spatial API</h3><p>Enriches coordinates with district, county, route, road name, and milepoint attributes.</p></article>
+          <article><h3>3. IndexedDB Cache</h3><p>GitHub Actions refreshes the published data daily; the browser caches the dataset for analysis.</p></article>
+        </div>
+      </section>
+      <details class="project-details civic-card">
+        <summary>More project information and resources</summary>
 
     <section>
         <h2>Disclaimers</h2>
@@ -122,9 +151,7 @@ The Python analysis and ETL are now part of this project. The nightly workflow d
         </a>
     </div>
 
-
-
-
-
+      </details>
+    </main>
 </body>
 </html>

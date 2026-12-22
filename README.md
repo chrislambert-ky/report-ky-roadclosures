@@ -150,7 +150,7 @@ The [Map + Table View](./html/analysis_by_maptable.html) combines a Leaflet map 
 
 ### Table and additional views
 
-- [Table View](./html/analysis_by_table.html) provides a sortable, paginated table with column filters, a data refresh button, and full or filtered CSV downloads.
+- [Table View](./html/analysis_by_table.html) provides a sortable, paginated table with global search, county and route-prefix selectors, column filters, a data refresh button, and full or filtered CSV downloads. Select a row to inspect its closure details and copy its coordinates; keyboard users can focus a row and press Enter or Space.
 - [Map View](./html/analysis_by_map.html) is a standalone map with year, district, county, and route-prefix filters, optional clustering, marker details, and data refresh.
 - [Grid.js comparison](./html/analysis_by_table_gridjs.html) offers global search, column filters, sorting, pagination, refresh, and filtered CSV export.
 - [Power BI](./html/powerbi.html) embeds the Power BI report. The [About page](./html/about.html) provides project background.

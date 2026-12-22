@@ -15,17 +15,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Analysis of KY Road Closures: Home</title>
     <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/site.css">
     
 </head>
 
-<body>
-    <nav class="main-nav">
-        <a class="nav-link" href="index.html">Home</a>
-        <a class="nav-link" href="html/analysis_dashboard.html">Analysis Dashboard</a>
-    <a class="nav-link" href="html/analysis_by_maptable.html">Map + Table View</a>
-    <a class="nav-link" href="html/analysis_by_table.html">Table View</a>
-            <a class="nav-link" href="html/about.html">About</a>
-    </nav>
+<body class="home-page">
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="site-brand" href="index.html" aria-current="page"><span class="site-brand-mark" aria-hidden="true">KY</span><span class="site-brand-text">KYTC Closures<small>Roadway Analysis</small></span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="html/analysis_dashboard.html">Analysis Dashboard</a>
+          <a href="html/analysis_by_maptable.html">Map + Table</a>
+          <a href="html/analysis_by_table.html">Table View</a>
+          <a href="html/about.html">About Project</a>
+        </nav>
+        <div class="site-external"><a href="https://goky.ky.gov" target="_blank" rel="noopener noreferrer">GoKY</a><a href="https://trak.kytc.ky.gov/" target="_blank" rel="noopener noreferrer">TRAK</a></div>
+      </div>
+    </header>
     <div>
         <h1>Interactive Report for KY Road Closures</h1>
         <h2>Explore closure counts and duration by year, month, district, and county</h2>

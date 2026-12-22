@@ -217,7 +217,7 @@ function chartOption(dimension, entries) {
       data: values.map((value, index) => ({
         value,
         itemStyle: {
-          color: isSelected(dimension, entries[index].key) ? '#5EB3E4' : '#5470C6',
+          color: isSelected(dimension, entries[index].key) ? '#003366' : '#006399',
           borderRadius: horizontal ? [0, 4, 4, 0] : [4, 4, 0, 0]
         }
       })),

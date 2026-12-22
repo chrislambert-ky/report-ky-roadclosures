@@ -18,34 +18,42 @@
     <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
     <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
     <link href="https://unpkg.com/tabulator-tables@6.3.1/dist/css/tabulator.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/site.css">
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
     <script type="text/javascript" src="https://unpkg.com/tabulator-tables@6.3.1/dist/js/tabulator.min.js"></script>
 </head>
-<body>
-    <nav class="main-nav">
-        <a class="nav-link" href="../index.html">Home</a>
-        <a class="nav-link" href="analysis_dashboard.html">Analysis Dashboard</a>
-  <a class="nav-link" href="analysis_by_maptable.html">Map + Table View</a>
-  <a class="nav-link" href="analysis_by_table.html">Table View</a>
-
-        <a class="nav-link" href="about.html">About</a>
-    </nav>
+<body class="map-table-page">
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="site-brand" href="../index.html"><span class="site-brand-mark" aria-hidden="true">KY</span><span class="site-brand-text">KYTC Closures<small>Roadway Analysis</small></span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="analysis_dashboard.html">Analysis Dashboard</a>
+          <a href="analysis_by_maptable.html" aria-current="page">Map + Table</a>
+          <a href="analysis_by_table.html">Table View</a>
+          <a href="about.html">About Project</a>
+        </nav>
+        <div class="site-external"><a href="https://goky.ky.gov" target="_blank" rel="noopener noreferrer">GoKY</a><a href="https://trak.kytc.ky.gov/" target="_blank" rel="noopener noreferrer">TRAK</a></div>
+      </div>
+    </header>
 
     <header class="page-header">
-        <h1>Interactive Analysis of KY Road Closures: Map + Table</h1>
-        <h2>Data refreshes daily 12:30am EST</h2>
+        <div>
+          <div class="page-title"><h1>Map + Table View</h1><span class="freshness-badge">Data refreshes daily</span></div>
+          <p class="page-subtitle">Explore closure locations across Kentucky. Select table rows to isolate specific markers.</p>
+        </div>
+        <div id="legendContainer" class="legend-container" aria-label="Map legend"></div>
     </header>
 
     <div class="content-container">
       <section class="map-section">
         <div class="map-layout">
           <div class="map-area">
-            <div id="legendContainer" class="legend-container"></div>
             <div id="mapStatus" class="map-status">Showing 0 records on map</div>
             <div id="map"></div>
           </div>
           <aside class="map-side-panel">
+            <div class="map-panel-heading"><span class="civic-kicker">Map filters</span><h2>Filter &amp; export</h2></div>
             <div class="side-panel-section">
               <label class="filter-label" for="yearFilterSelect">Year</label>
               <select id="yearFilterSelect" class="filter-select filter-select--narrow"></select>
@@ -87,7 +95,7 @@
       </section>
 
       <section class="table-section">
-        <div class="status-line">
+        <div class="status-line"><strong>Synced closure records <span>(select rows to isolate on map)</span></strong>
           <span id="dataStatus">Loading data...</span>
         </div>
         <div id="table-shell">
@@ -278,8 +286,8 @@
     }
 
     function yearColor(year) {
-      const palette = ['#1f77b4','#ff7f0e','#2ca02c','#d62728','#9467bd','#8c564b','#e377c2','#7f7f7f','#bcbd22','#17becf'];
-      const idx = (parseInt(year, 10) || 0) % palette.length;
+      const palette = ['#d49a00', '#1d6a52', '#ac3400', '#006399', '#003366', '#1f477b'];
+      const idx = (((parseInt(year, 10) || 2021) - 2021) % palette.length + palette.length) % palette.length;
       return palette[idx];
     }
 
@@ -475,11 +483,7 @@
         selectedMapRecords.push(record);
       }
 
-      if (selectedMapRecords.length > 0) {
-        renderMap(selectedMapRecords);
-      } else {
-        renderMap(currentTableRows);
-      }
+      renderMap(getMapRowsForCurrentSelection());
     }
 
     function initializeTable(data) {
@@ -530,7 +534,7 @@
       gridApi = new Tabulator(tableContainer, {
         data: initialRows,
         layout: 'fitDataStretch',
-        responsiveLayout: 'collapse',
+        responsiveLayout: false,
         pagination: true,
         paginationSize: 10,
         placeholder: 'No rows found',

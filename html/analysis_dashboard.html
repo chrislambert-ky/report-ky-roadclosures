@@ -7,40 +7,45 @@
     <title>Road Closure Analysis Dashboard</title>
     <link rel="stylesheet" href="../css/apache-viz.css">
     <link rel="stylesheet" href="../css/analysis-dashboard.css">
+    <link rel="stylesheet" href="../css/site.css">
     <script src="https://cdn.jsdelivr.net/npm/echarts/dist/echarts.min.js"></script>
 </head>
 <body>
-    <nav class="main-nav" aria-label="Main navigation">
-        <a class="nav-link" href="../index.html">Home</a>
-        <a class="nav-link active" href="analysis_dashboard.html" aria-current="page">Analysis Dashboard</a>
-        <a class="nav-link" href="analysis_by_maptable.html">Map + Table View</a>
-        <a class="nav-link" href="analysis_by_table.html">Table View</a>
-        <a class="nav-link" href="about.html">About</a>
-    </nav>
+    <header class="site-header">
+        <div class="site-header-inner">
+            <a class="site-brand" href="../index.html"><span class="site-brand-mark" aria-hidden="true">KY</span><span class="site-brand-text">KYTC Closures<small>Roadway Analysis</small></span></a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="analysis_dashboard.html" aria-current="page">Analysis Dashboard</a>
+                <a href="analysis_by_maptable.html">Map + Table</a>
+                <a href="analysis_by_table.html">Table View</a>
+                <a href="about.html">About Project</a>
+            </nav>
+            <div class="site-external"><a href="https://goky.ky.gov" target="_blank" rel="noopener noreferrer">GoKY</a><a href="https://trak.kytc.ky.gov/" target="_blank" rel="noopener noreferrer">TRAK</a></div>
+        </div>
+    </header>
 
     <header class="dashboard-header">
         <div>
-            <p class="eyebrow">KENTUCKY ROAD CLOSURES</p>
-            <h1>Analysis Dashboard</h1>
-            <p class="dashboard-description">Explore closure patterns over time and across Kentucky districts and counties.</p>
+            <div class="page-title"><h1>Analysis Dashboard</h1><span class="freshness-badge">Data refreshes daily</span></div>
+            <p class="dashboard-description">Explore closure counts and total duration across Kentucky years, months, districts, and counties.</p>
         </div>
-        <p class="refresh-note">Data refreshes daily</p>
+        <button id="resetDashboard" class="civic-button" type="button">Reset controls</button>
     </header>
+
+    <div class="summary-cards" aria-live="polite">
+        <article class="summary-card">
+            <span class="summary-label">Closures in selection</span>
+            <strong id="closureTotal">—</strong>
+        </article>
+        <article class="summary-card">
+            <span class="summary-label">Duration in selection</span>
+            <strong id="durationTotal">—</strong>
+        </article>
+        <div class="selection-summary"><span class="summary-label">Active filter scope</span><p id="selectionSummary">Loading report data...</p></div>
+    </div>
 
     <main class="dashboard-layout">
         <section class="dashboard-content" aria-label="Road closure visualizations">
-            <div class="summary-cards" aria-live="polite">
-                <article class="summary-card">
-                    <span class="summary-label">Closures in selection</span>
-                    <strong id="closureTotal">—</strong>
-                </article>
-                <article class="summary-card">
-                    <span class="summary-label">Duration in selection</span>
-                    <strong id="durationTotal">—</strong>
-                </article>
-                <p id="selectionSummary" class="selection-summary">Loading report data...</p>
-            </div>
-
             <div class="visualization-grid">
                 <article class="visual-card">
                     <div class="visual-card-heading">
@@ -94,7 +99,6 @@
                     <p class="eyebrow">REPORT CONTROLS</p>
                     <h2>Customize view</h2>
                 </div>
-                <button id="resetDashboard" class="reset-button" type="button">Reset</button>
             </div>
 
             <fieldset class="control-group measure-control">

@@ -14,53 +14,142 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Analysis of KY Road Closures: Table</title>
     <link rel="stylesheet" href="../css/analysis_by_table.css">
+    <link href="https://unpkg.com/tabulator-tables@6.3.1/dist/css/tabulator.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/site.css">
+    <script src="https://unpkg.com/tabulator-tables@6.3.1/dist/js/tabulator.min.js"></script>
 </head>
 
-<body>
-    <nav class="main-nav">
-        <a class="nav-link" href="../index.html">Home</a>
-        <a class="nav-link" href="analysis_dashboard.html">Analysis Dashboard</a>
-  <a class="nav-link" href="analysis_by_maptable.html">Map + Table View</a>
-  <a class="nav-link" href="analysis_by_table.html">Table View</a>
-
-        <a class="nav-link" href="about.html">About</a>
-    </nav>
-    <div style="text-align: center;">
-        <h1>Interactive Analysis of KY Road Closures</h1>
-        <h2>Data refreshes daily 12:30am EST</h2>
-
-<!-- Tabulator is used here for a lighter table experience. -->
-<link href="https://unpkg.com/tabulator-tables@6.3.1/dist/css/tabulator.min.css" rel="stylesheet">
-<script type="text/javascript" src="https://unpkg.com/tabulator-tables@6.3.1/dist/js/tabulator.min.js"></script>
-
-<!-- Download buttons -->
-<div style="margin-bottom:1rem;display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;">
-  <button id="download-full-csv" class="font-bold">Download Full CSV</button>
-  <button id="download-filtered-csv" class="font-bold">Download Filtered CSV</button>
-  <button id="refresh-data-btn" class="font-bold" style="background:#e9f5ff;color:#003764;border:1px solid #003764;">Refresh Data</button>
-</div>
-
-<div style="text-align:center;margin-bottom:8px;font-size:0.95em;color:#333;">
-  <span id="dataStatus">Loading data...</span>
-</div>
-
-<!-- I'm over documenting for the sake of my sanity -->
-<!-- Quite a bit of the code below can be found on the AG Grid website or googling. -->
-<!-- https://www.ag-grid.com/javascript-data-grid/getting-started/ -->
-<!-- AI doesn't always get it right with this library. -->
-
-<!-- I have to setup somewhere in the HTML for the script to interact with the html -->
-<div id="table-shell">
-  <div id="myTable"></div>
-</div>
+<body class="table-page">
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="../index.html"><span class="site-brand-mark" aria-hidden="true">KY</span><span class="site-brand-text">KYTC Closures<small>Roadway Analysis</small></span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="analysis_dashboard.html">Analysis Dashboard</a>
+        <a href="analysis_by_maptable.html">Map + Table</a>
+        <a href="analysis_by_table.html" aria-current="page">Table View</a>
+        <a href="about.html">About Project</a>
+      </nav>
+      <div class="site-external"><a href="https://goky.ky.gov" target="_blank" rel="noopener noreferrer">GoKY</a><a href="https://trak.kytc.ky.gov/" target="_blank" rel="noopener noreferrer">TRAK</a></div>
+    </div>
+  </header>
+  <main class="site-container table-workspace">
+    <header class="table-page-header">
+      <div>
+        <div class="page-title"><h1>KY Road Closure Records</h1><span class="freshness-badge">Data refreshes daily</span></div>
+        <p id="dataStatus" class="page-subtitle" role="status">Loading data...</p>
+      </div>
+      <div class="table-actions">
+        <button id="refresh-data-btn" class="civic-button" type="button">Refresh data</button>
+        <button id="download-full-csv" class="civic-button" type="button">Download full CSV</button>
+        <button id="download-filtered-csv" class="civic-button primary" type="button">Download filtered CSV</button>
+      </div>
+    </header>
+    <section class="table-filters civic-card" aria-label="Table filters">
+      <label class="table-search">Search closures<input id="table-search" class="civic-input" type="search" placeholder="Search county, route, road name, or comment..."></label>
+      <label>County<select id="table-county" class="civic-input"><option value="">All counties</option></select></label>
+      <label>Route prefix<select id="table-route" class="civic-input"><option value="">All routes</option></select></label>
+      <button id="clear-table-filters" class="civic-button" type="button">Clear filters</button>
+      <span class="table-filter-hint">Select a row to inspect coordinates and full notes.</span>
+    </section>
+    <div class="table-layout">
+      <div id="table-shell"><div id="myTable"></div></div>
+      <aside id="detailDrawer" class="detail-drawer civic-card" aria-label="Closure details" hidden>
+        <div class="detail-heading"><div><span id="drawerRoute" class="civic-kicker"></span><h2 id="drawerTitle">Closure details</h2></div><button id="closeDrawer" class="civic-button" type="button" aria-label="Close closure details">Close</button></div>
+        <dl>
+          <div><dt>Milepoint</dt><dd id="drawerMilepoint"></dd></div>
+          <div><dt>Duration (hrs)</dt><dd id="drawerDuration"></dd></div>
+          <div><dt>Reported on</dt><dd id="drawerReported"></dd></div>
+          <div><dt>End date</dt><dd id="drawerEnded"></dd></div>
+          <div class="detail-coordinates"><dt>Coordinates</dt><dd id="drawerCoords"></dd></div>
+        </dl>
+        <button id="copyCoords" class="civic-button" type="button">Copy coordinates</button>
+        <span id="copyStatus" role="status"></span>
+        <h3>Comments</h3><p id="drawerComments"></p>
+      </aside>
+    </div>
+    <section class="table-data-note civic-card">
+      <h2>Understand the data</h2>
+      <p>This table represents a daily snapshot from a real-time decision support system. The real-time system processes Kentucky roadway data every two minutes. Reported On and End Date are the earliest and latest recorded timestamps; ongoing closures may show the previous day's midnight as the end date. For informational purposes only; not an official KYTC analysis.</p>
+    </section>
+  </main>
 
 <script src="../js/idb_data_loader.js"></script>
 <script>
 let gridApi = null;
 let fullData = [];
+let selectedRowElement = null;
+let selectedRecord = null;
+
+function filterValue(value) {
+  return String(value ?? '').trim() || 'Unknown';
+}
+
+function populateTableFilters(data) {
+  [
+    ['table-county', 'County_Name', 'All counties'],
+    ['table-route', 'Route_Prefix', 'All routes']
+  ].forEach(([id, field, placeholder]) => {
+    const select = document.getElementById(id);
+    const previous = select.value;
+    const values = [...new Set(data.map(row => filterValue(row[field])))].sort((a, b) => a.localeCompare(b));
+    select.replaceChildren(new Option(placeholder, ''));
+    values.forEach(value => select.add(new Option(value, value)));
+    if (values.includes(previous)) select.value = previous;
+  });
+}
+
+function applyTableFilters() {
+  if (!gridApi) return;
+  const search = document.getElementById('table-search').value.trim().toLowerCase();
+  const county = document.getElementById('table-county').value;
+  const route = document.getElementById('table-route').value;
+  gridApi.setFilter(record => {
+    const searchable = ['County_Name', 'Route_Label', 'Route_Prefix', 'Road_Name', 'Comments']
+      .map(field => String(record[field] ?? '').toLowerCase()).join(' ');
+    return (!search || searchable.includes(search))
+      && (!county || filterValue(record.County_Name) === county)
+      && (!route || filterValue(record.Route_Prefix) === route);
+  });
+}
+
+function showClosureDetails(row) {
+  const record = row.getData();
+  if (selectedRowElement) selectedRowElement.classList.remove('inspecting');
+  selectedRowElement = row.getElement();
+  selectedRowElement.classList.add('inspecting');
+  selectedRecord = record;
+  const values = {
+    drawerRoute: record.Route_Label || 'Route unknown',
+    drawerTitle: `${record.Road_Name || 'Road unknown'} · ${record.County_Name || 'Unknown'} County`,
+    drawerMilepoint: record.Milepoint ?? 'Unknown',
+    drawerDuration: record.Duration_Hours ?? 'Unknown',
+    drawerReported: record.Reported_On || 'Unknown',
+    drawerEnded: record.End_Date || 'Unknown',
+    drawerCoords: record.latitude != null && String(record.latitude).trim() !== ''
+      && record.longitude != null && String(record.longitude).trim() !== ''
+      ? `${record.latitude}, ${record.longitude}` : 'Unavailable',
+    drawerComments: record.Comments || 'No additional comments recorded.'
+  };
+  Object.entries(values).forEach(([id, value]) => {
+    document.getElementById(id).textContent = String(value);
+  });
+  document.getElementById('copyCoords').disabled = values.drawerCoords === 'Unavailable';
+  document.getElementById('copyStatus').textContent = '';
+  document.getElementById('detailDrawer').hidden = false;
+}
+
+function closeClosureDetails(restoreFocus = true) {
+  document.getElementById('detailDrawer').hidden = true;
+  if (selectedRowElement) selectedRowElement.classList.remove('inspecting');
+  if (restoreFocus && selectedRowElement?.isConnected) selectedRowElement.focus();
+  selectedRowElement = null;
+  selectedRecord = null;
+}
 
 function initializeTable(data) {
   fullData = Array.isArray(data) ? data : [];
+  populateTableFilters(fullData);
+  closeClosureDetails(false);
 
   const columnDefs = [
     { title: 'County', field: 'County_Name', sorter: 'string', width: 100, headerFilter: 'input', headerFilterFunc: 'like', headerFilterLiveFilter: true, headerFilterPlaceholder: 'Filter County' },
@@ -94,10 +183,22 @@ function initializeTable(data) {
     resizableColumns: false,
     movableColumns: false,
     rowFormatter: function(row) {
-      row.getElement().style.minHeight = '24px';
+      const element = row.getElement();
+      element.tabIndex = 0;
+      element.onkeydown = event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          showClosureDetails(row);
+        }
+      };
     }
   });
 
+  gridApi.on('tableBuilt', applyTableFilters);
+  gridApi.on('rowClick', (event, row) => showClosureDetails(row));
+  gridApi.on('dataFiltered', (filters, rows) => {
+    if (selectedRecord && !rows.some(row => row.getData() === selectedRecord)) closeClosureDetails(false);
+  });
   window.gridApi = gridApi;
 }
 
@@ -116,6 +217,29 @@ loadData({
 });
 
 document.addEventListener('DOMContentLoaded', function() {
+  document.getElementById('table-search').addEventListener('input', applyTableFilters);
+  document.getElementById('table-county').addEventListener('change', applyTableFilters);
+  document.getElementById('table-route').addEventListener('change', applyTableFilters);
+  document.getElementById('clear-table-filters').addEventListener('click', function() {
+    document.getElementById('table-search').value = '';
+    document.getElementById('table-county').value = '';
+    document.getElementById('table-route').value = '';
+    if (gridApi) {
+      gridApi.clearFilter(true);
+      applyTableFilters();
+    }
+  });
+  document.getElementById('closeDrawer').addEventListener('click', () => closeClosureDetails());
+  document.getElementById('copyCoords').addEventListener('click', async function() {
+    const status = document.getElementById('copyStatus');
+    try {
+      await navigator.clipboard.writeText(document.getElementById('drawerCoords').textContent);
+      status.textContent = 'Coordinates copied.';
+    } catch (error) {
+      console.error('Could not copy coordinates', error);
+      status.textContent = 'Could not copy coordinates.';
+    }
+  });
   document.getElementById('download-full-csv').addEventListener('click', function() {
     const csv = convertToCSV(fullData);
     downloadCSV(csv, 'road_closures_full.csv');
@@ -177,15 +301,5 @@ function downloadCSV(csv, filename) {
   URL.revokeObjectURL(url);
 }
 </script>
-<section>
-  <p><b>UNDERSTAND THE DATA:</b> 
-    This table represents a daily snapshot from a real-time decision support system.<br>
-    The real-time system processes data on Kentucky roadways every 2 minutes.  <br>
-    <b>"Reported On"</b> and <b>"End Date"</b> are obtained through an aggregation of <b>min(timestamp)</b> and <b>max(timestamp)</b>.<br>
-    Events that are ongoing will typically display with "End Date" of Midnight (00:00) from the previous day's date<br>
-    since the last known occurrence for that road closure was processed at Midnight (00:00) EST.<br>
-    </p>
-
-</section>
 </body>
 </html>
