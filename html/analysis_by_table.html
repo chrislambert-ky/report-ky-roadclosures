@@ -58,22 +58,9 @@
 <script>
 let gridApi = null;
 let fullData = [];
-let currentTableRows = [];
-
-function updateCurrentTableRows() {
-  if (!gridApi) {
-    currentTableRows = fullData.slice();
-    return;
-  }
-
-  currentTableRows = gridApi.getRows()
-    .filter(row => row.isVisible())
-    .map(row => row.getData());
-}
 
 function initializeTable(data) {
   fullData = Array.isArray(data) ? data : [];
-  currentTableRows = fullData.slice();
 
   const columnDefs = [
     { title: 'County', field: 'County_Name', sorter: 'string', width: 100, headerFilter: 'input', headerFilterFunc: 'like', headerFilterLiveFilter: true, headerFilterPlaceholder: 'Filter County' },
@@ -96,7 +83,7 @@ function initializeTable(data) {
   }
 
   gridApi = new Tabulator(tableContainer, {
-    data: currentTableRows,
+    data: fullData,
     layout: 'fitDataStretch',
     responsiveLayout: false,
     pagination: true,
@@ -108,14 +95,10 @@ function initializeTable(data) {
     movableColumns: false,
     rowFormatter: function(row) {
       row.getElement().style.minHeight = '24px';
-    },
-    dataFiltered: function() {
-      updateCurrentTableRows();
     }
   });
 
   window.gridApi = gridApi;
-  updateCurrentTableRows();
 }
 
 loadData({
@@ -139,7 +122,11 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 
   document.getElementById('download-filtered-csv').addEventListener('click', function() {
-    const csv = convertToCSV(currentTableRows);
+    if (!gridApi) {
+      console.error('Cannot export filtered rows before the table is ready.');
+      return;
+    }
+    const csv = convertToCSV(gridApi.getData('active'));
     downloadCSV(csv, 'road_closures_filtered.csv');
   });
 
