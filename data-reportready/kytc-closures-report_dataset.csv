@@ -1,6 +1,13 @@
 District,County,Route,Road_Name,Begin_MP,End_MP,Comments,Reported_On,End_Date,latitude,longitude,Duration_Default,Duration_Hours
+2,Henderson,KY-1557,HOUSEBRIDGE RD,2.0,3.0,Roadway blocked due to flooding. Updates as available.,2025-02-15 23:33:29,2026-12-25 23:58:16,37.70739,-87.734606,678 days 00:24:47,16272.4131
+2,Henderson,KY-2247,POSEY BALL RD,0.1,0.1,Roadway blocked due to flooding.  Updates as available.,2026-12-23 20:47:12,2026-12-25 23:58:16,37.781405,-87.499355,2 days 03:11:04,51.1844
+2,Henderson,KY-812,AIRLINE RD,2.0,5.0,Roadway blocked due to flooding.  Updates as available.,2026-12-23 20:43:58,2026-12-25 23:58:16,37.774019,-87.489634,2 days 03:14:18,51.2383
+2,Webster,KY-138,KY-138,10.5,10.7,Roadway blocked due to flooding. Updates as available.,2026-12-23 23:30:07,2026-12-25 23:58:16,37.488994,-87.50045,2 days 00:28:09,48.4692
+2,Webster,KY-145,KY-145,0.1,0.3,Roadway blocked due to flooding. Updates as available.,2026-12-23 23:30:07,2026-12-25 23:58:16,37.641042,-87.645401,2 days 00:28:09,48.4692
+2,Webster,KY-270,KY-270,7.5,8.5,Roadway blocked due to flooding. Updates as available.,2026-12-23 23:30:06,2026-12-25 23:58:16,37.465322,-87.784299,2 days 00:28:10,48.4694
+2,Webster,KY-874,KY-874,1.0,2.0,Roadway blocked due to flooding. Updates as available.,2024-05-27 02:55:52,2026-12-25 23:58:16,37.475883,-87.746449,942 days 21:02:24,22629.04
 2,Webster,KY-270,KY-270,7.4,8.3,Roadway blocked due to flooding. Updates as available.,2026-12-14 11:03:27,2026-12-21 14:18:02,37.464936,-87.786049,7 days 03:14:35,171.2431
-2,Daviess,KY-298,HILL BRIDGE RD,2.0,3.0,Roadway blocked due to flooding. Updates as available.,2023-01-05 11:17:15,2026-12-21 14:16:01,37.676873,-87.101143,1446 days 02:58:46,34706.9794
+2,Daviess,KY-298,HILL BRIDGE RD,2.0,3.0,Roadway blocked due to flooding. Updates as available.,2023-01-05 11:17:15,2026-12-21 14:16:01,37.67688,-87.101148,1446 days 02:58:46,34706.9794
 2,Daviess,KY-762,KY-762,1.0,1.0,Roadway blocked due to flooding. Updates as available.,2026-12-14 12:45:31,2026-12-21 14:16:01,37.639748,-86.944336,7 days 01:30:30,169.5083
 2,Webster,KY-874,KY-874,0.1,2.0,Roadway blocked due to flooding. Updates as available.,2026-12-14 11:04:10,2026-12-21 14:16:01,37.466541,-87.734902,7 days 03:11:51,171.1975
 1,Hickman,KY-780,KY-780,2.0,3.0,Roadway blocked due to flooding. Updates as available.,2023-03-04 00:18:00,2026-12-16 16:22:02,36.630542,-88.998614,1383 days 16:04:02,33208.0672
@@ -23,7 +30,6 @@ District,County,Route,Road_Name,Begin_MP,End_MP,Comments,Reported_On,End_Date,la
 1,Graves,KY-408,KY-408 E,9.5,9.5,Roadway blocked due to flooding. Updates as available.,2026-08-20 10:20:21,2026-08-20 16:08:08,36.855597,-88.641722,0 days 05:47:47,5.7964
 2,Webster,KY-270,KY-270,6.9,8.3,Roadway blocked due to flooding. Updates as available.,2026-07-27 08:36:15,2026-07-29 11:18:03,37.467283,-87.79442,2 days 02:41:48,50.6967
 2,Hopkins,KY-502,COILTOWN RD,1.5,4.8,Roadway blocked due to flooding. Updates as available.,2026-07-27 05:54:46,2026-07-29 11:16:02,37.294594,-87.671219,2 days 05:21:16,53.3544
-2,Henderson,KY-1557,HOUSEBRIDGE RD,2.0,3.0,Roadway blocked due to flooding. Updates as available.,2025-02-15 23:33:29,2026-07-29 11:14:01,37.707397,-87.734611,528 days 11:40:32,12683.6756
 2,Henderson,KY-812,AIRLINE RD,4.0,5.0,Roadway blocked due to flooding. Updates as available.,2025-02-15 23:30:09,2026-07-29 11:10:02,37.790962,-87.519374,528 days 11:39:53,12683.6647
 2,Webster,KY-857,KY-857,3.0,4.0,All lanes blocked duet to down trees,2026-07-27 08:44:32,2026-07-27 20:58:13,37.556929,-87.794264,0 days 12:13:41,12.2281
 2,Webster,KY-270,KY-270,6.9,8.3,"Road blocked due to flooding, seek alternate route. Updates as available.",2026-07-27 08:36:15,2026-07-27 15:26:02,37.467283,-87.79442,0 days 06:49:47,6.8297
@@ -42,7 +48,7 @@ District,County,Route,Road_Name,Begin_MP,End_MP,Comments,Reported_On,End_Date,la
 5,Jefferson,I-65,I-65,128.7,129.7,May be viewed on CCTV_05_65_1289,2026-07-16 14:07:01,2026-07-16 15:36:02,38.16333,-85.72063,0 days 01:29:01,1.4836
 12,Pike,KY-194,KY-194,23.6,23.7,,2026-07-12 19:51:59,2026-07-15 22:06:21,37.532266,-82.368049,3 days 02:14:22,74.2394
 11,Whitley,I-75,I-75 RAMP to US 25W,15.0,15.0,Northbound I-75 exit ramp to US 25 W (Exit 15) is blocked due to a rock slide.  Seek an alternate route.,2026-07-15 17:38:50,2026-07-15 19:46:12,36.790482,-84.169231,0 days 02:07:22,2.1228
-3,Edmonson,KY-655,SEGAL RD,2.0,3.0,Roadway blocked due to flooding. Updates as available.,2024-05-27 09:27:54,2026-07-15 12:10:01,37.222902,-86.369259,779 days 02:42:07,18698.7019
+3,Edmonson,KY-655,SEGAL RD,2.0,3.0,Roadway blocked due to flooding. Updates as available.,2024-05-27 09:27:54,2026-07-15 12:10:01,37.22291,-86.369285,779 days 02:42:07,18698.7019
 4,Hart,KY-728,PRICEVILLE RD,11.2,11.3,Roadway blocked due to flooding. Updates as available.,2026-07-12 11:57:14,2026-07-15 11:28:03,37.380485,-86.003131,2 days 23:30:49,71.5136
 4,Hart,KY-728,PRICEVILLE RD,11.6,11.7,Roadway blocked due to flooding. Updates as available.,2026-07-12 12:00:51,2026-07-15 11:28:03,37.377814,-85.996728,2 days 23:27:12,71.4533
 7,Boyle,US-127,N MAPLE AVE,7.0,7.0,Roadway blocked due to flooding. Updates as available.,2026-07-12 12:30:52,2026-07-14 10:12:17,37.661169,-84.783895,1 days 21:41:25,45.6903
@@ -661,7 +667,6 @@ District,County,Route,Road_Name,Begin_MP,End_MP,Comments,Reported_On,End_Date,la
 12,Johnson,KY-689,KY-689,3.0,3.0,Roadway blocked due to flooding. Updates as available.,2025-04-04 19:10:07,2025-04-11 18:34:02,37.891664,-82.935509,6 days 23:23:55,167.3986
 2,McLean,KY-85,KY-85,6.6,8.3,Both directions all lanes blocked due to flooding. Seek alternate route.,2025-04-11 07:48:09,2025-04-11 17:42:02,37.447596,-87.201167,0 days 09:53:53,9.8981
 2,McLean,KY-2385,KY-2385,0.1,4.4,Roadway blocked due to flooding. Updates as available.,2025-02-21 09:29:20,2025-04-11 17:40:02,37.460371,-87.309867,49 days 08:10:42,1184.1783
-2,McLean,KY-2385,KY-2385,0.1,4.4,Roadway blocked due to flooding. Updates as available.,2025-02-21 09:29:20,2025-04-11 17:40:02,37.458311,-87.278655,49 days 08:10:42,1184.1783
 2,Hopkins,KY-862,LENIN RD,2.8,5.0,Roadway blocked due to flooding. Updates as available. .,2025-04-07 10:47:10,2025-04-11 17:30:01,37.389678,-87.433769,4 days 06:42:51,102.7142
 2,Hopkins,KY-2337,TUCKER SCHOOLHOUSE RD,4.0,4.0,Roadway blocked due to flooding. Updates as available.,2025-04-04 14:32:30,2025-04-11 17:28:02,37.379667,-87.501714,7 days 02:55:32,170.9256
 2,Hopkins,US-41A,NEBO RD,12.0,13.0,Roadway blocked due to flooding. Updates as available.,2025-02-15 23:36:54,2025-04-11 17:24:06,37.392872,-87.696483,54 days 17:47:12,1313.7867
@@ -714,7 +719,6 @@ District,County,Route,Road_Name,Begin_MP,End_MP,Comments,Reported_On,End_Date,la
 9,Greenup,KY-1,E K RD,0.1,2.0,Roadway blocked due to flooding. Updates as available.,2025-04-04 17:44:15,2025-04-11 15:04:02,38.400069,-82.911108,6 days 21:19:47,165.3297
 9,Greenup,KY-1,E K RD,16.0,17.0,Roadway blocked due to flooding. Updates as available.,2025-04-04 11:29:08,2025-04-11 15:04:02,38.553493,-82.81703,7 days 03:34:54,171.5817
 3,Edmonson,KY-1749,WINGFIELD CHURCH RD,3.4,3.4,Roadway blocked due to flooding. Updates as available.,2025-04-05 06:47:02,2025-04-11 14:46:02,37.173538,-86.3472,6 days 07:59:00,151.9833
-3,Edmonson,KY-655,SEGAL RD,2.0,3.0,Roadway blocked due to flooding. Updates as available.,2024-05-27 09:27:54,2025-04-11 14:46:02,37.22291,-86.369285,319 days 05:18:08,7661.3022
 7,Woodford,KY-1267,KEENE TROY PIKE,0.1,0.1,Roadway blocked due to flooding. Updates as available.,2025-04-04 07:56:54,2025-04-11 14:12:02,37.911002,-84.692883,7 days 06:15:08,174.2522
 7,Woodford,KY-1964,CLIFTON RD,15.0,17.0,Roadway blocked due to flooding. Updates as available.,2025-04-05 14:22:41,2025-04-11 14:12:02,38.084076,-84.820615,5 days 23:49:21,143.8225
 2,Hopkins,KY-70,ANTON RD,23.0,24.0,Roadway blocked due to flooding. Updates as available.,2025-04-06 00:02:17,2025-04-11 13:42:02,37.333704,-87.421385,5 days 13:39:45,133.6625
@@ -746,12 +750,12 @@ District,County,Route,Road_Name,Begin_MP,End_MP,Comments,Reported_On,End_Date,la
 1,Graves,KY-348,KY-348 W,0.1,1.2,Roadway blocked due to flooding. Updates as available.,2025-04-04 13:46:56,2025-04-11 08:42:06,36.942775,-88.56101,6 days 18:55:10,162.9194
 1,McCracken,KY-348,KY-348,6.2,7.2,Roadway blocked due to flooding. Updates as available.,2025-04-04 06:46:27,2025-04-11 08:42:06,36.951425,-88.585808,7 days 01:55:39,169.9275
 3,Butler,US-231,BOWLING GREEN RD,8.0,10.0,Roadway blocked due to flooding. Updates as available.,2025-04-05 09:56:17,2025-04-11 08:04:02,37.191393,-86.703991,5 days 22:07:45,142.1292
-2,Daviess,KY-298,HILL BRIDGE RD,2.0,3.0,Roadway blocked due to flooding. Updates as available.,2023-01-05 11:17:15,2025-04-11 07:42:01,37.67688,-87.101148,826 days 20:24:46,19844.4128
 5,Henry,KY-202,DRENNON RD,6.8,10.2,Roadway blocked due to flooding. Updates as available.,2025-04-05 13:16:09,2025-04-10 20:26:02,38.499448,-85.081579,5 days 07:09:53,127.1647
 5,Henry,KY-389,RIVER RD,8.0,8.0,Roadway blocked due to flooding. Updates as available.,2025-04-05 12:08:44,2025-04-10 20:22:01,38.469399,-84.96126,5 days 08:13:17,128.2214
 2,McLean,KY-254,KY-254,3.8,4.9,Roadway blocked due to flooding. Updates as available.,2025-04-10 19:08:14,2025-04-10 19:14:01,37.426342,-87.289252,0 days 00:05:47,0.0964
 2,McLean,KY-136,KY-136,6.0,9.0,Roadway blocked due to flooding. Updates as available.,2025-04-07 08:26:58,2025-04-10 19:06:01,37.589505,-87.297897,3 days 10:39:03,82.6508
 2,Henderson,KY-1299,KY-1299,5.0,7.0,Roadway blocked due to flooding. Updates as available.,2025-04-08 17:25:46,2025-04-10 18:46:02,37.734299,-87.579881,2 days 01:20:16,49.3378
+2,Henderson,KY-1557,HOUSEBRIDGE RD,2.0,3.0,Roadway blocked due to flooding. Updates as available.,2025-02-15 23:33:29,2025-04-10 18:46:02,37.707397,-87.734611,53 days 19:12:33,1291.2092
 2,Christian,KY-272,CANTON ST,9.6,9.6,Roadway blocked due to flooding. Updates as available.,2025-04-05 23:37:24,2025-04-10 18:44:02,36.860597,-87.513575,4 days 19:06:38,115.1106
 2,Christian,KY-1914,CROFTON FIRE TOWER RD,2.3,2.3,Roadway blocked due to flooding. Updates as available.,2025-04-07 00:20:37,2025-04-10 18:40:02,37.067678,-87.403655,3 days 18:19:25,90.3236
 2,Caldwell,KY-70,KY-70,15.5,16.2,Roadway blocked due to flooding.  Updates as available.,2025-04-05 19:52:01,2025-04-10 16:16:02,37.268464,-87.819116,4 days 20:24:01,116.4003
@@ -3998,6 +4002,7 @@ District,County,Route,Road_Name,Begin_MP,End_MP,Comments,Reported_On,End_Date,la
 1,McCracken,KY-1255,BONDS RD,1.0,2.0,Roadway blocked due to flooding. Updates as available.,2022-01-09 09:00:00,2022-04-17 17:58:01,36.955014,-88.558039,98 days 08:58:01,2360.9669
 2,Christian,KY-1338,COLLINS BRIDGE RD,3.1,3.1,Roadway blocked due to flooding. Updates as available.,2022-04-13 13:18:00,2022-04-17 17:58:01,37.11671,-87.622297,4 days 04:40:01,100.6669
 4,Breckinridge,KY-261,KY-261,15.2,15.2,Roadway blocked due to flooding. Updates as available.,2022-02-03 12:00:00,2022-04-17 17:58:01,37.814128,-86.431861,73 days 05:58:01,1757.9669
+2,Christian,KY-1338,COLLINS BRIDGE RD,3.1,3.1,Roadway blocked due to flooding. Updates as available.,2022-04-13 13:18:00,2022-04-17 17:58:01,37.11678,-87.622314,4 days 04:40:01,100.6669
 2,Christian,KY-1338,COLLINS BRIDGE RD,3.1,3.1,Road blocked due to flooding. Updates as available.,2022-04-15 18:46:00,2022-04-16 15:22:01,37.11671,-87.622297,0 days 20:36:01,20.6003
 2,Ohio,KY-919,KY-919,3.0,4.0,Road blocked due to flooding. Updates as available.,2022-04-15 12:49:00,2022-04-16 14:34:00,37.552221,-86.692898,1 days 01:45:00,25.75
 1,Marshall,KY-1462,BENTON-BIRMINGHAM RD,1.0,2.0,Roadway blocked due to flooding. Updates as available.,2022-01-09 14:42:00,2022-04-15 19:50:01,36.873238,-88.32393,96 days 05:08:01,2309.1336
